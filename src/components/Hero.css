@@ -1,0 +1,183 @@
+/* ================================
+   HERO SECTION
+==================================*/
+.hero{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:160px 20px 120px;
+  background:linear-gradient(180deg,#ffffff 0%,#f7f8fa 100%);
+  overflow:hidden;
+}
+
+.hero-content{
+  max-width:900px;
+  z-index:2;
+  animation:fadeUp 1.2s ease both;
+}
+
+.headline{
+  font-family:'Poppins',sans-serif;
+  font-weight:700;
+  font-size:3.2rem;
+  line-height:1.15;
+  color:#0a0a0a;
+  letter-spacing:-0.02em;
+  margin:0;
+}
+
+.sub{
+  font-family:'Inter',sans-serif;
+  font-size:1.1rem;
+  color:#444;
+  margin-top:16px;
+  line-height:1.6;
+  max-width:640px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+/* ================================
+   CTA BUTTONS
+==================================*/
+.cta-row{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:14px;
+  margin-top:36px;
+  flex-wrap:wrap;
+}
+
+/* shared button base */
+.btn-pill{
+  border:none;
+  cursor:pointer;
+  font-size:15px;
+  font-family:'Inter',sans-serif;
+  border-radius:50%; /* Circular buttons */
+  padding:18px 45px;
+  transition:all 0.3s ease;
+  text-transform:none;
+  font-weight:600;
+  backdrop-filter:blur(12px);
+}
+
+/* primary button */
+.MuiButton-root.btn-primary{
+  background:linear-gradient(135deg,#000000,#1a1a1a);
+  color:#fff;
+  box-shadow:0 6px 20px rgba(0,0,0,0.2);
+}
+.MuiButton-root.btn-primary:hover{
+  transform:translateY(-2px);
+  box-shadow:0 12px 24px rgba(0,0,0,0.25);
+}
+
+/* glass button */
+.MuiButton-root.btn-glass{
+  background:rgba(255,255,255,0.6);
+  color:#0a0a0a;
+  border:1.5px solid rgba(0,0,0,0.08);
+  box-shadow:0 4px 18px rgba(0,0,0,0.05);
+}
+.MuiButton-root.btn-glass:hover{
+  background:rgba(255,255,255,0.9);
+  transform:translateY(-2px);
+  box-shadow:0 6px 22px rgba(0,0,0,0.1);
+}
+
+/* ================================
+   HERO IMAGE
+==================================*/
+.hero-art{
+  position:relative;
+  margin-top:80px;
+  z-index:1;
+  animation:fadeIn 1.6s ease both;
+  background:none; /* Removed background color */
+}
+.hero-art img{
+  width:100%;
+  max-width:600px;
+  height:auto;
+  object-fit:contain;
+  filter:drop-shadow(0 20px 40px rgba(0,0,0,0.1));
+  transition:transform 0.3s ease;
+}
+.hero-art img:hover{
+  transform:translateY(-4px);
+}
+
+/* ================================
+   BRAND ROW
+==================================*/
+.brand-row{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:48px;
+  flex-wrap:wrap;
+  margin-top:100px;
+  opacity:0.8;
+  animation:fadeIn 1.8s ease both;
+}
+.brand-row img{
+  height:32px;
+  width:auto;
+  filter:grayscale(100%) brightness(0);
+  opacity:0.6;
+  transition:opacity 0.3s ease,filter 0.3s ease;
+}
+.brand-row img:hover{
+  opacity:1;
+  filter:grayscale(0%) brightness(1);
+}
+
+/* ================================
+   FOOTER SPACE
+==================================*/
+.footer-space{
+  height:120px;
+}
+
+/* ================================
+   ANIMATIONS
+==================================*/
+@keyframes fadeUp{
+  0%{opacity:0;transform:translateY(20px)}
+  100%{opacity:1;transform:translateY(0)}
+}
+@keyframes fadeIn{
+  0%{opacity:0}
+  100%{opacity:1}
+}
+
+/* ================================
+   RESPONSIVE
+==================================*/
+@media(max-width:900px){
+  .headline{font-size:2.4rem;}
+  .sub{font-size:1rem;}
+  .hero-art img{max-width:480px;}
+}
+
+@media(max-width:600px){
+  .hero{
+    padding:120px 16px 80px;
+  }
+  .cta-row{
+    flex-direction:column;
+    gap:12px;
+  }
+  .headline{
+    font-size:2rem;
+  }
+  .btn-pill{
+    width:80%;
+    border-radius:50px; /* More oval on mobile */
+  }
+}
